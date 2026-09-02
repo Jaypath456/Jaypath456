@@ -52,6 +52,19 @@ healthcare platforms managing 10,000+ patient records, and I hold an
 <tr>
 <td width="50%" valign="top">
 
+**[LLM Resume Tailoring Pipeline](https://github.com/Jaypath456/llm-resume-pipeline)**
+
+Pipeline that tailors resumes per job description using Gemini, then verifies
+output instead of trusting the model's own claims — compiles the LaTeX,
+extracts real rendered PDF text, and runs deterministic checks for layout
+fit, fabricated skills, and narrative coherence. A second, independent
+model (Groq) proofreads the final PDF separately from the model that wrote it.
+
+`Python` `Gemini API` `Groq` `LaTeX` `pdflatex` `Prompt Engineering`
+
+</td>
+<td width="50%" valign="top">
+
 **[Learning Management System](https://github.com/Jaypath456/classavo)**
 
 Full-stack LMS with role-based access for instructors and students. Real-time
@@ -61,6 +74,7 @@ with instant grading, JWT auth.
 `Django` `DRF` `React` `WebSockets` `PostgreSQL`
 
 </td>
+</tr>
 <td width="50%" valign="top">
 
 **[Fraud Detection w/ Graph Neural Networks](https://github.com/Jaypath456/gnn-fraud-detection)**
