@@ -1,139 +1,81 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1326,50:0f2744,100:0a1326&height=180&section=header&text=Jay%20Niketan%20Pathare&fontSize=38&fontColor=64FFDA&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Backend%20%2B%20Applied%20ML&descAlignY=58&descAlign=50&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1326,50:0f2744,100:0a1326&height=170&section=header&text=Jay%20Niketan%20Pathare&fontSize=38&fontColor=64FFDA&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Backend%20Systems%20%2B%20Applied%20AI&descAlignY=60&descAlign=50" width="100%" alt="Jay Niketan Pathare | Software Engineer"/>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=MS+CS+%40+University+at+Buffalo;Backend+Systems+%2B+Machine+Learning;Open+to+full-time+roles&font=Fira+Code&center=true&width=480&height=35&color=64FFDA&vCenter=true&size=15&background=00000000" />
-
-<a href="https://www.linkedin.com/in/jaypathare3/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-LinkedIn-0a1326?style=flat-square&logo=linkedin&logoColor=64FFDA"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=jayadmit456@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-Email-0a1326?style=flat-square&logo=gmail&logoColor=64FFDA"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://jay-portfolio-black-eight.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-Portfolio-0a1326?style=flat-square&logo=vercel&logoColor=64FFDA"/></a>
+[Portfolio](https://jay-portfolio-black-eight.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/jaypathare3/) · [Email](mailto:jayadmit456@gmail.com)
 
 </div>
 
-<br/>
+### About me
 
-### `$ about.md`
+I'm a software engineer pursuing my MS in Computer Science at the University at Buffalo. I work on backend systems, developer tools and applied AI, with a particular interest in how they behave when requests repeat, services fail or a model gets something wrong.
 
-> **whoami** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Jay Niketan Pathare, Buffalo NY  
-> **role** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Software Engineer — Backend Systems + Applied ML  
-> **education** &nbsp;&nbsp;&nbsp;&nbsp; MS Computer Science @ University at Buffalo (3.85 GPA)  
-> **status** &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Open to full-time roles · F-1 OPT eligible Dec 2026  
+Previously, I worked at Thesis Mumbai Tech on healthcare applications, including patient management, live device monitoring and telemedicine. At HeinOnline through UB, I worked on a metadata extraction pipeline combining APIs, web scraping and OCR/LLMs across 28,000+ pages of law journals.
 
-I'm a software engineer specializing in backend systems and machine learning.
-My work turns complex data into scalable architecture — whether that's
-training GraphSAGE models for fraud detection or engineering hybrid
-OCR-LLM pipelines for industry clients.
+- **Education:** MS Computer Science, University at Buffalo · 3.85/4.0 GPA
+- **Graduation:** February 1, 2027
+- **Available to start:** March 15, 2027
+- **Location:** Buffalo, NY · Open to relocation
 
-Before Buffalo, I was a **Software Engineer at Thesis Mumbai Tech**, building
-healthcare platforms managing 10,000+ patient records, and I hold an
-**AWS Cloud Practitioner** certification.
+I'm looking for full-time software engineering roles in backend development and applied AI/ML.
 
-📍 Buffalo, NY &nbsp;·&nbsp; Open to relocation &nbsp;·&nbsp; F-1 OPT eligible Dec 2026
+### Featured projects
 
-<br/>
+#### [LedgerFlow](https://github.com/Jaypath456/ledgerFlow)
+**Payments backend with a double-entry ledger**
 
-### `$ tech --stack`
+A local payments system built to explore what happens when services fail or messages arrive more than once. Payments move through Kafka into a PostgreSQL ledger, with checks that prevent retries from posting the same payment twice. Includes 84 passing tests and six SQL checks for ledger correctness.
 
-**Languages** &nbsp; `Python` `JavaScript` `SQL` `C`
+`Java` `Spring Boot` `Kafka` `PostgreSQL` `Docker`
 
-**Backend & Frameworks** &nbsp; `Django` `Node.js` `ReactJS` `WebRTC` `REST API`
+#### [RIPPLE](https://github.com/Jaypath456/ripple)
+**Change-impact analysis for Python code**
 
-**Data & Analytics** &nbsp; `Pandas` `NumPy` `PyTorch` `TensorFlow` `scikit-learn` `LLMs`
+Takes a feature request and proposes which source files, tests and regression areas may be affected. It then compares that prediction with the actual Git diff to flag missed tests, unchanged callers and unexpected edits. Python controls tool execution and evidence validation. The offline suite has 856 passing tests.
 
-**Cloud & DevOps** &nbsp; `AWS (EC2, RDS, VPC)` `Docker` `Git` `Linux`
+`Python` `AST` `Git` `Pydantic` `pytest`
 
-**Databases & IoT** &nbsp; `PostgreSQL` `MySQL` `Redis` `IoT Pipelines`
+#### Incident Triage Agent
+**Investigating service failures from logs and metrics**
 
-<br/>
+A read-only agent that queries logs, metrics and runbooks, then drafts a report with citations. Code enforces tool permissions and call limits, checks that cited evidence was retrieved and labels reports when a source is missing. Built and evaluated on simulated incidents, with 466 passing automated tests.
 
-### `$ ls projects/ --featured`
+`Python` `LangGraph` `Pydantic` `Docker`
 
-<table>
-<tr>
-<td width="50%" valign="top">
+#### [LaunchOps](https://github.com/Jaypath456/LaunchOps)
+**Employee onboarding workflows**
 
-**[LLM Resume Tailoring Pipeline](https://github.com/Jaypath456/llm-resume-pipeline)**
+A local onboarding platform for HR, IT, managers and employees. Tasks have owners, prerequisites and required evidence. Background workers handle simulated account provisioning, with retry checks that prevent duplicate accounts. Includes 126 passing backend tests and 47 frontend tests.
 
-Pipeline that tailors resumes per job description using Gemini, then verifies
-output instead of trusting the model's own claims — compiles the LaTeX,
-extracts real rendered PDF text, and runs deterministic checks for layout
-fit, fabricated skills, and narrative coherence. A second, independent
-model (Groq) proofreads the final PDF separately from the model that wrote it.
+`Python` `Django REST Framework` `MongoDB` `React` `TypeScript` `Go`
 
-`Python` `Gemini API` `Groq` `LaTeX` `pdflatex` `Prompt Engineering`
+#### [GoingOnce](https://github.com/raunakpandey1/goingonce)
+**Multi-agent car marketplace prototype**
 
-</td>
-<td width="50%" valign="top">
+Built with a four-person team using simulated marketplace data. I worked across the four agents, mainly negotiation and fleet planning, and built the React and Streamlit interfaces. Model calls handle language and photos; code handles pricing and negotiation rules. Every simulated bid or listing requires human approval.
 
-**[Learning Management System](https://github.com/Jaypath456/classavo)**
+`Python` `LangGraph` `Claude API` `React` `Streamlit`
 
-Full-stack LMS with role-based access for instructors and students. Real-time
-messaging via Django Channels, Slate.js rich-text authoring, quiz engine
-with instant grading, JWT auth.
+#### [Fraud Detection with Graph Neural Networks](https://github.com/Jaypath456/gnn-fraud-detection)
+**Learning from connections between transactions**
 
-`Django` `DRF` `React` `WebSockets` `PostgreSQL`
+Trained and compared GraphSAGE, GAT and MLP models on IEEE-CIS transaction data. GraphSAGE reached 0.9259 AUC-ROC against about 0.858 for the MLP baseline. The project also examines which transaction links contribute to the graph model's results.
 
-</td>
-</tr>
-<td width="50%" valign="top">
+`PyTorch` `PyTorch Geometric` `GraphSAGE` `scikit-learn`
 
-**[Fraud Detection w/ Graph Neural Networks](https://github.com/Jaypath456/gnn-fraud-detection)**
+### More work
 
-GraphSAGE-based fraud detection on IEEE-CIS, converting transactions into a
-graph via shared card/device/email features. 0.93 AUC-ROC, benchmarked
-against GAT and MLP baselines.
+- **[LLM Resume Tailoring Pipeline](https://github.com/Jaypath456/llm-resume-pipeline):** Turns job descriptions into resumes and cover letters grounded in verified experience. Checks claims in Python, compiles LaTeX and reads the rendered PDF to verify layout. Includes 2,500+ automated tests.
+- **Pintos OS:** Implemented the user-program layer of a teaching operating system in C, covering process startup, parent-child synchronization, 13 system calls and memory-access checks. All 80 tests pass.
 
-`PyTorch` `GraphSAGE` `GNNs`
+### Tech I work with
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, Java, JavaScript, TypeScript, Go, C, SQL |
+| Backend & web | Spring Boot, Django, Django REST Framework, React |
+| Data & messaging | PostgreSQL, MongoDB, MySQL, Redis, Kafka |
+| AI & ML | PyTorch, scikit-learn, LangGraph, Pandas, NumPy |
+| Infrastructure & testing | AWS, Docker, Kubernetes, GitHub Actions, pytest, JUnit, Vitest |
 
-**[AI Metadata Extraction Pipeline](https://github.com/Jaypath456/AI_metadata_extraction_pipeline)**
-
-Hybrid OCR-LLM pipeline using Tesseract + Qwen-35B across 1,000+ legacy law
-journals. 90% reduction in manual workload at 92%+ accuracy, with a
-confidence-scoring layer for human review.
-
-`Tesseract-OCR` `Qwen-35B` `Docker` `ETL`
-
-</td>
-<td width="50%" valign="top">
-
-**[Pintos OS: User Programs](https://github.com/CSE-421-521-Spring2026/pa2-it_worked_on_my_system)**
-
-Built the User Programs subsystem for the Pintos kernel — secure argument
-passing, semaphore-based process synchronization, and strict user memory
-pointer validation.
-
-`C` `Kernel` `Syscalls` `Memory Management`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-### `$ certs --awards`
-
-- 🏅 **[AWS Cloud Practitioner](https://www.credly.com/badges/6a3649a7-3e17-487b-bff4-b27c6b69ff62/public_url)** — Amazon Web Services (2024)
-- 📄 **[Research Publication](https://ijrar.org/papers/IJRAR23B2524.pdf)** — "Music Genre Classification", IJRAR Vol. 10, Issue 2 (97.68% accuracy, CatBoost + KNN)
-- 🎓 **[Certificate of Appreciation](https://drive.google.com/file/d/15yVN_8Dbgkt-B_pCi7V1fGcuibhWLiNA/view?usp=sharing)** — University at Buffalo, GitHub workshop event management
-
-
-### `$ connect --with jay`
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/jaypathare3/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-LinkedIn-0a1326?style=for-the-badge&logo=linkedin&logoColor=64FFDA"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=jayadmit456@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-Email-0a1326?style=for-the-badge&logo=gmail&logoColor=64FFDA"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://jay-portfolio-black-eight.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-Portfolio-0a1326?style=for-the-badge&logo=vercel&logoColor=64FFDA"/></a>
-
-<br/><br/>
-
-<sub>⚡ Currently exploring full-time roles in backend engineering and ML &nbsp;·&nbsp; Available for F-1 OPT from December 2026</sub>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1326,50:0f2744,100:0a1326&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1326,50:0f2744,100:0a1326&height=80&section=footer" width="100%" alt=""/>
